@@ -8,6 +8,7 @@
 * Aluminum bars for rigidity
 * Headers for the microcontroller to the PCB
 * Printed Circuit Board (to simplify wiring)
+* 3 Switches (pause/play, skip, replay)
 * 12v and 5v power supply
 
 # Costs of Each Component
@@ -23,5 +24,6 @@
 | PCB From FEDC         | 1 PCB                 | $50                   | $50                   |
 | Header Pins           | 2x40 pins             | $1.50                 | $3.00                 |
 | 300 Watt Power Supply | 1                     | FREE                  | $0                    |
+| Alps Keyboard Switches| 3                     | FREE                  | $0                    |
 
 ### Total Cost of all Components: $229.78
