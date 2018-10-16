@@ -13,3 +13,11 @@
 2. MIDI to JSON converter will be written to translate the MIDI files in to something more reasonable (contains the times the notes will be played down to the microsecond).
 3. Serial communications routine will be written to send the relevant JSON data to the UBW32 Microcontroller.
 4. Microcontroller software will be written in C. Will take the timestamps from the JSON folder and generate interrupts for when each note should be played. For each interrupt, the specified note will send a signal to correct pin to play the sound on the glockenspiel.
+
+# Task Delegation
+* Alejandra
+* MIDI file handler from the USB stick and making sure the MIDI files are valid (Python)
+* MIDI converter. Will convert the MIDI file to a more meaningful format (Javascript)
+* Serial communications between the RPi and UBW32 (Python or C/C++)
+* Kenneth Obkirchner
+* Jonathan Westerfield
