@@ -1,1 +1,11 @@
 Welcome to the CSCE462 wiki!
+
+# CSCE 462 Project: The AutoSpiel
+Team Members: Jonathan Westerfield, Alejandra Sandoval, and Kenneth Obkirchner
+# Objective
+The AutoSpiel is a self playing glockenspiel. To use, you will stick a USB loaded with MIDI (.mid) files and the AutoSpiel will read and play the files automatically on the glockenspiel. 
+
+![{Image Glockenspiel}](http://encoreyouthmusic.com/wp-content/uploads/2016/02/glockenspiel-1050x539.jpg?i=13951)
+
+# What makes this unique
+The AutoSpiel will not need to be hard coded with certain songs to play. It will read from the USB stick, convert the MIDI file to useable data and play music. Also, the AutoSpiel is designed to be removable. It can be attached to any glockenspiel (that has the correct number of keys) and play music.
