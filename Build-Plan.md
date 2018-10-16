@@ -6,6 +6,7 @@
     * If board cannot be fabricated at FEDC, a single layer PCB can be built from a copper plate and etched with ferric chloride acid.
 3. Solenoids will be attached to the brace and wired up to the circuit board.
 4. Power supply (it is a computer power supply with a 12v and 5v rail) will supply power to the UBW32, Raspberry Pi, and the solenoids.
+5. 3 Buttons (for pause/play, skip, and replay) will be wired into the RPi
 5. Raspberry Pi will be connected to the UBW32 which will then be connected to the transistors which determine whether a solenoid gets power to play a note
 
 # Software that needs to be written
