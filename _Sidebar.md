@@ -1,0 +1,10 @@
+# Project Directory
+[Project Outline](https://github.com/JonathanGWesterfield/CSCE462/wiki/Project-Outline "Project Outline")
+---
+[Materials and Costs](https://github.com/JonathanGWesterfield/CSCE462/wiki/Materials-and-Costs "Materials and Costs")
+---
+[Build Plan](https://github.com/JonathanGWesterfield/CSCE462/wiki/Build-Plan "Build Plan")
+---
+
+
+
