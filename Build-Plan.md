@@ -19,9 +19,11 @@
     * MIDI file handler from the USB stick and making sure the MIDI files are valid (Python)
     * MIDI converter. Will convert the MIDI file to a more meaningful format (Javascript)
     * Serial communications between the RPi and UBW32 (Python or C/C++)
+        * Will also implement interrupt system to handle skip and replay functionality (from the RPi side)
 * Kenneth Obkirchner
     * Microcontroller (C/C++)
     * Will be using the input data stream from the RPi in order to activate the solenoids at the correct time
+    * Will handle interrupts if pause/play button is hit
 * Jonathan Westerfield
     * Printed Circuit Board Designer. Will design the PCB design in order to simplify the system wiring
     * Builder. Will build the physical unit
