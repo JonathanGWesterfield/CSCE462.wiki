@@ -15,6 +15,9 @@ The AutoSpiel will not need to be hard coded with certain songs to play. It will
 * Wires
 * BJT Transistors (TIP120 Darlington Transistors) (x32)
 * UBW32 Microcontroller (to activate the solenoids)
+* Aluminum bars for rigidity
+* Headers for the microcontroller to the PCB
+* Printed Circuit Board (to simplify wiring)
 
 # Costs of Each Component
 |          Part         	| Quantities     	| Part Unit Cost 	| Part Total Cost 	|
@@ -26,6 +29,7 @@ The AutoSpiel will not need to be hard coded with certain songs to play. It will
 | Aluminum Braces       	| 1 1/2x36in bar 	| $3.44          	| $4.00           	|
 | Solder Wire           	| 2 rolls        	| $7.29          	| $14.58          	|
 | 18 Gauge Wire         	| 100 ft         	| $18.99         	| $19.00          	|
-| PCB From FEDC                 | 1 PCB                 | $50                   | $50                   |
+| PCB From FEDC         | 1 PCB                 | $50                   | $50                   |
+| Header Pins           | 2x40 pins             | $1.50                 | $3.00
 
-# Total Cost of all Components: $226.78
+# Total Cost of all Components: $229.78
