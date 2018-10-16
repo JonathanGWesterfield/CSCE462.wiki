@@ -32,7 +32,7 @@ The AutoSpiel will not need to be hard coded with certain songs to play. It will
 | 18 Gauge Wire         	| 100 ft         	| $18.99         	| $19.00          	|
 | PCB From FEDC         | 1 PCB                 | $50                   | $50                   |
 | Header Pins           | 2x40 pins             | $1.50                 | $3.00                 |
-| 300 Watt Power Supply | 1                     | FREE                  | 0                     |
+| 300 Watt Power Supply | 1                     | FREE                  | $0                     |
 
 # Total Cost of all Components: $229.78
 
