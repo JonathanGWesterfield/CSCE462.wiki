@@ -5,6 +5,9 @@
 * Board Schematics have been finished and sent to fabrication center
 * File handler has been written and has button functionality (needs button debouncing)
 * Nu32 controller has arrived
+* Control board is built
+    * Has pause/play, skip, and rewind buttons
+    * Has LCD screen to display what song is playing
 
 ## 11/14/18
 * Nu32 controller is broken due to poor construction
