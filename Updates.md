@@ -10,6 +10,7 @@
     * Has LCD screen to display what song is playing
 
 ## 11/14/18
+* Tested that control board works with the file handler (for the buttons)
 * Nu32 controller is broken due to poor construction
     - It was defective and the mini usb port came off along with the contact pads for the data connections
     - We were unable to fix it due to the contact pads coming off
