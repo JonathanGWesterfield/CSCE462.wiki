@@ -5,6 +5,8 @@
 ---
 [Build Plan](https://github.com/JonathanGWesterfield/CSCE462/wiki/Build-Plan "Build Plan")
 ---
+[Project Updates](https://github.com/JonathanGWesterfield/CSCE462/wiki/Updates "Project Updates")
+---
 
 
 
