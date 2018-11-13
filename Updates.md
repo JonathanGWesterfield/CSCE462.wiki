@@ -1,0 +1,15 @@
+# Project Updates
+### Project will be updated weekly during checkpoint meetings
+
+## 11/7/18
+* Board Schematics have been finished and sent to fabrication center
+* File handler has been written and has button functionality (needs button debouncing)
+* Nu32 controller has arrived
+
+## 11/14/18
+* Nu32 controller is broken due to poor construction
+    - It was defective and the mini usb port came off along with the contact pads for the data connections
+    - We were unable to fix it due to the contact pads coming off
+* Purchased a new Nu32 microcontroller
+* Circuit board has been fabricated
+    - Need to start attaching components (resistors, diodes transistors, etc) to the board
