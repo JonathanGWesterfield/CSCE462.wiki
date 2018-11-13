@@ -17,3 +17,8 @@
 * Purchased a new Nu32 microcontroller
 * Circuit board has been fabricated
     - Need to start attaching components (resistors, diodes transistors, etc) to the board
+* Extract information from .JSON file
+    - Written in Python 3
+    - List format: [C4, .56, D3, .87, F4,.89,...]
+
+
