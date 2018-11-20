@@ -27,4 +27,5 @@
 * Added the LCD screen and functionality to display the name of the song playing
 * All solenoids have been attached to the bracket
 * Serial Communications have been started
+* Developed a C program that accurately pulses 16 NU32 pins by using note and time arrays.
 
