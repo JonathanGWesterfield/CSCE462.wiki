@@ -21,4 +21,10 @@
     - Written in Python 3
     - List format: [C4, .56, D3, .87, F4,.89,...]
 
+## 11/20/18
+* Inserted all parts (transistors, resistors, diodes and sockets) onto the PCB
+    - Tested a note on the board to see if it worked
+* Added the LCD screen and functionality to display the name of the song playing
+* All solenoids have been attached to the bracket
+* Serial Communications have been started
 
