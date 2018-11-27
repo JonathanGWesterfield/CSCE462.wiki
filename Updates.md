@@ -29,3 +29,11 @@
 * Serial Communications have been started
 * Developed a C program that accurately pulses 16 NU32 pins by using note and time arrays.
 
+## 11/26/18
+* Created Silent Night song for glockenspiel
+* Changed file handler code
+    - Reads JSON
+    - Checks what notes that are played at the same time and construct new note identification
+    - Construct time into a NU32 time counter type
+ 
+
