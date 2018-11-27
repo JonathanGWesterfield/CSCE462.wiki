@@ -7,6 +7,9 @@
 ---
 [Project Updates](https://github.com/JonathanGWesterfield/CSCE462/wiki/Updates "Project Updates")
 ---
+[Photo Gallery](https://github.com/JonathanGWesterfield/CSCE462/wiki/Photo-Gallery "Photo Gallery")
+---
+
 
 
 
