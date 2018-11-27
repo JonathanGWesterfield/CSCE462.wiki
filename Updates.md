@@ -36,7 +36,12 @@
     - Checks what notes that are played at the same time and construct new note identification
     - Construct time into a NU32 time counter type
 * Circuit board connected to solenoids
-    - All notes have been repaired
+* Solenoids wires have been organized and bundled 
+* Circuit board was tested and repaired
+    - TAMU Fischer EDC board was very poor quality
+    - Board didn't function properly due to mistakes in fabrication
+    - Multiple notes didn't work
+    - Board was troubleshooted
     - All notes now work and is ready for microcontroller
  
 
