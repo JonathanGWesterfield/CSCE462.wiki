@@ -11,7 +11,7 @@
 * 3 Switches (pause/play, skip, replay)
 * 12v and 5v power supply
 
-# Costs of Each Component
+# Projected Costs of Each Component
 |          Part         	| Quantities     	| Part Unit Cost 	| Part Total Cost 	|
 |:---------------------:	|----------------	|----------------	|-----------------	|
 | Solenoids             	| 32             	| $2.60          	| $83.20          	|
@@ -27,3 +27,6 @@
 | Alps Keyboard Switches| 3                     | FREE                  | $0                    |
 
 ### Total Cost of all Components: $229.78
+
+# Actual End Cost Breakdown
+[PUT SOME STUFF HERE]
