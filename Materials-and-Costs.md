@@ -25,8 +25,9 @@
 | Header Pins           | 2x40 pins             | $1.50                 | $3.00                 |
 | 300 Watt Power Supply | 1                     | FREE                  | $0                    |
 | Alps Keyboard Switches| 3                     | FREE                  | $0                    |
+|-----------------------|---------------------|------------------|-------------------|
+|       Total Cost      |                     |                  |      $220.78      |
 
-### Total Cost of all Components: $229.78
 
 # Actual End Cost Breakdown
 |          Part         |      Parts Used     | Parts Unit Costs | Parts Total Costs |
