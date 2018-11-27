@@ -29,4 +29,25 @@
 ### Total Cost of all Components: $229.78
 
 # Actual End Cost Breakdown
-[PUT SOME STUFF HERE]
+|          Part         |      Parts Used     | Parts Unit Costs | Parts Total Costs |
+|:---------------------:|:-------------------:|:----------------:|:-----------------:|
+| Solenoids             |          50         |       $2.60      |        $130       |
+| Wire                  |        100 ft       |      $18.99      |       $18.99      |
+| Nu32 Board            |       1 Board       |      $49.99      |       $49.99      |
+| 1 kOhm Resistors      |        1 Pack       |       $6.62      |       $6.62       |
+| TIP120 Transistors    |          50         |       $0.38      |       $19.00      |
+| 1N4007 Diodes         |       100 Pack      |       $4.60      |       $4.69       |
+| Toggle Switches       |        5 Pack       |       $4.32      |       $4.32       |
+| Molex Power Connector |        4 Pack       |       $4.74      |       $4.74       |
+| UBW32                 | Bought but not used |      $39.99      |       $39.99      |
+| Power Supply          | 1 Unit              |       FREE       |         $0        |
+| Aluminum Clamps       | 2 Clamps            |       FREE       |         $0        |
+| Wood                  | 1 4x4 ft sheet      |       FREE       |         $0        |
+| Epoxy                 | 1 Unit (2 tubes)    |       $8.78      |       $8.78       |
+| Raspberry Pi          | 1 Unit              |       FREE       |         $0        |
+| LCD Screen            | 1 Screen            |       FREE       |         $0        |
+| PCB Proto Board       | 1 Board             |       FREE       |         $0        |
+| ALPS Switches         | 3                   |       FREE       |         $0        |
+| Power Circuit Board   | 1 Board             |       FREE       |         $0        |
+|-----------------------|---------------------|------------------|-------------------|
+|       Total Cost      |                     |                  |      $287.12      |
