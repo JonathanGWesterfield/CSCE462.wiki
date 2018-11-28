@@ -41,14 +41,14 @@
 | Toggle Switches       |        5 Pack       |       $4.32      |       $4.32       |
 | Molex Power Connector |        4 Pack       |       $4.74      |       $4.74       |
 | UBW32                 | Bought but not used |      $39.99      |       $39.99      |
-| Power Supply          | 1 Unit              |       FREE       |         $0        |
-| Aluminum Clamps       | 2 Clamps            |       FREE       |         $0        |
+| Power Supply          | 1                   |       FREE       |         $0        |
+| Aluminum Clamps       | 2                   |       FREE       |         $0        |
 | Wood                  | 1 4x4 ft sheet      |       FREE       |         $0        |
 | Epoxy                 | 1 Unit (2 tubes)    |       $8.78      |       $8.78       |
-| Raspberry Pi          | 1 Unit              |       FREE       |         $0        |
-| LCD Screen            | 1 Screen            |       FREE       |         $0        |
-| PCB Proto Board       | 1 Board             |       FREE       |         $0        |
+| Raspberry Pi          | 1                   |       FREE       |         $0        |
+| LCD Screen            | 1                   |       FREE       |         $0        |
+| PCB Proto Board       | 1                   |       FREE       |         $0        |
 | ALPS Switches         | 3                   |       FREE       |         $0        |
-| Power Circuit Board   | 1 Board             |       FREE       |         $0        |
+| Power Circuit Board   | 1                   |       FREE       |         $0        |
 |-----------------------|---------------------|------------------|-------------------|
 |       Total Cost      |                     |                  |      $287.12      |
