@@ -29,3 +29,27 @@
     * Printed Circuit Board Designer. Will design the PCB design in order to simplify the system wiring
     * Builder. Will build the physical unit
     * Project Manager
+
+# Deviations
+
+### There were a number of deviations of our project from what was initially defined in the project proposal. The differences are as follows:
+* Microcontroller Change
+    * Changed from the UBW32 to the Nu32 Controller
+    * UBW32 had no documentation but Nu32 had an entire textbook 
+    * Same microprocessor
+* Solenoid Circuit Changes
+    * Needed to purchase resistors and diodes
+    * Circuit changed in order to protect Nu32 from power surges 
+    * Solenoids are inductors that store charge and would burn out the microcontroller without the circuit change
+    * Diode is a flyback diode that allows power to dissipate safely
+    * Resistor is put between controller and solenoid as further flyback protection
+* Extra parts for power circuit board
+    * Molex power connector to connect power supply to the board safely
+    * Toggle switch to safely and easily turn the power supply
+    * Motherboard headers to allow for removal of the Nu32 to ease microcontroller debugging
+* LCD screen added
+    * Displays the song that is playing
+    * Is free 
+    * Soldered to a prototype board along with the switches
+    * Prototype board was also free
+
