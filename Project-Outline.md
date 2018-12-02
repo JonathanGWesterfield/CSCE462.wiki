@@ -7,3 +7,6 @@ The AutoSpiel is a self playing glockenspiel. To use, you will stick a USB loade
 
 # What makes this unique
 The AutoSpiel will not need to be hard coded with certain songs to play. It will read from the USB stick, convert the MIDI file to useable data and play music. Also, the AutoSpiel is designed to be removable. It can be attached to any glockenspiel (that has the correct number of keys) and play music.
+
+# Final Demo Video
+[Demonstration](https://youtu.be/raUURq9Vs24)
