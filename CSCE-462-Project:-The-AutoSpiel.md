@@ -1,6 +1,5 @@
 
 ***
-# CSCE 462 Project: The AutoSpiel
 
 # Objective
 The AutoSpiel is a self playing glockenspiel. To use, you will stick a USB loaded with MIDI (.mid) files and the AutoSpiel will read and play the files automatically on the glockenspiel. 
