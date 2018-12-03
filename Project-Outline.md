@@ -10,10 +10,10 @@ The AutoSpiel will not need to be hard coded with certain songs to play. It will
 
 # Updated Demo Video 
 Playing more complex music, cleaner AutoSpiel appearance and details of operation
-[Click here to see the updated demo]
+* [Click here to see the updated demo](https://youtu.be/RzqktkT8eVc)
 
 # Final Demo Video
-[Click here to see the demo](https://youtu.be/raUURq9Vs24)
+* [Click here to see the demo](https://youtu.be/raUURq9Vs24)
 
 # The Team
 ![](https://github.com/JonathanGWesterfield/CSCE462/blob/master/Project%20Files/AutoSpiel%20Images/JPG's/Team%20Photo.jpg)
