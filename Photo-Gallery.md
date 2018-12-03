@@ -8,3 +8,6 @@
 
 ### Board Layout (Found the PCB Layouts folder)
 ![Board Schematic](https://github.com/JonathanGWesterfield/CSCE462/blob/master/Project%20Files/AutoSpiel%20Images/AutoSpiel%20Board.png)
+
+# All other Images
+[All other images of the project and build plan can be found here](https://github.com/JonathanGWesterfield/CSCE462/tree/master/Project%20Files/AutoSpiel%20Images)
