@@ -1,5 +1,5 @@
 # Project Directory
-[Project Outline](https://github.com/JonathanGWesterfield/CSCE462/wiki/Project-Outline "Project Outline")
+[Project Outline](https://github.com/JonathanGWesterfield/CSCE462/wiki/CSCE-462-Project:-The-AutoSpiel "Project Outline")
 ---
 [Materials and Costs](https://github.com/JonathanGWesterfield/CSCE462/wiki/Materials-and-Costs "Materials and Costs")
 ---
