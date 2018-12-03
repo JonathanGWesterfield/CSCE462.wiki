@@ -10,3 +10,7 @@ The AutoSpiel will not need to be hard coded with certain songs to play. It will
 
 # Final Demo Video
 [Demonstration](https://youtu.be/raUURq9Vs24)
+
+# The Team
+![](https://github.com/JonathanGWesterfield/CSCE462/blob/master/Project%20Files/AutoSpiel%20Images/JPG's/Team%20Photo.jpg)
+From left to right: Kenneth Obkirchner, Jonathan Westerfield, Alejandra Sandoval
