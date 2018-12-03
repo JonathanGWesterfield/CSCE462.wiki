@@ -43,5 +43,15 @@
     - Multiple notes didn't work
     - Board was troubleshooted
     - All notes now work and is ready for microcontroller
- 
+
+## 12/2/18
+* PROJECT COMPLETE
+* Can send music from RPi to Nu32 
+* Can play music
+* Can pause/play, skip and rewind songs
+* Made Demo video
+* Completed demo paperwork
+* Cleaned up wires to make it more presentable
+* Uploaded 3 test songs to demo
+* Programmed the AutoSpiel to play the Windows XP startup theme on startup to indicate it is ready to play
 
