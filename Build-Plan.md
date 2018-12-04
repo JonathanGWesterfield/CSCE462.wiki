@@ -47,9 +47,9 @@
     * Solenoids are inductors that store charge and would burn out the microcontroller without the circuit change
     * Diode is a flyback diode that allows power to dissipate safely
     * Resistor is put between controller and solenoid as further flyback protection
-        * Also prevents the microcontroller from overcurrent draw
+        * Prevents the microcontroller from overcurrent draw
         * Based on the beta value of the transistor, the current of the base will be around 30-50 times less than the current of the collector (which the solenoid draws 1.5 A) 
-        * This prevents the transistor from pulling too much current from the microcontroller
+        * This prevents the transistor from pulling too much current from the microcontroller which can only handle about a maximum of 40 mA for all GPIO
     * References for the solenoid circuit can be found here and here:
         * [Overly Complicated Article](https://www.electronicdesign.com/analog/what-s-all-solenoid-driver-stuff-anyhow)
         * [The One We Actually Used](https://www.bc-robotics.com/tutorials/controlling-a-solenoid-valve-with-arduino/)
