@@ -1,9 +1,6 @@
 # Final Product
 ![Completed AutoSpiel](https://github.com/JonathanGWesterfield/CSCE462/blob/master/Project%20Files/AutoSpiel%20Images/JPG's/IMG_0416.JPG)
 
-# Team Photo
-![Team Photo Image](https://github.com/JonathanGWesterfield/CSCE462/blob/master/Project%20Files/AutoSpiel%20Images/JPG's/Team%20Photo%202.jpg)
-
 # Pictures of the build process
 
 ### Individual Solenoid Circuit
