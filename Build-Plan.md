@@ -33,16 +33,23 @@
 # Deviations
 
 ### There were a number of deviations of our project from what was initially defined in the project proposal. The differences are as follows:
+* Music File Handling Changes
+    * Will not convert from MIDI to JSON
+        * Can do this online at tone.js [here](https://tonejs.github.io/MidiConvert/)
+    * Will just upload the converted JSON's to the RPi
 * Microcontroller Change
     * Changed from the UBW32 to the Nu32 Controller
     * UBW32 had no documentation but Nu32 had an entire textbook 
-    * Same microprocessor
+    * Same microprocessor (PIC32)
 * Solenoid Circuit Changes
     * Needed to purchase resistors and diodes
     * Circuit changed in order to protect Nu32 from power surges 
     * Solenoids are inductors that store charge and would burn out the microcontroller without the circuit change
     * Diode is a flyback diode that allows power to dissipate safely
     * Resistor is put between controller and solenoid as further flyback protection
+    * References for the solenoid circuit can be found here and here:
+        * [Overly Complicated Article](https://www.electronicdesign.com/analog/what-s-all-solenoid-driver-stuff-anyhow)
+        * [The One We Actually Used](https://www.bc-robotics.com/tutorials/controlling-a-solenoid-valve-with-arduino/)
 * Extra parts for power circuit board
     * Molex power connector to connect power supply to the board safely
     * Toggle switch to safely and easily turn the power supply
