@@ -12,7 +12,7 @@
 ### Board Schematic (Found the PCB Layouts folder)
 ![Board Schematic Image](https://github.com/JonathanGWesterfield/CSCE462/blob/master/Project%20Files/AutoSpiel%20Images/AutoSpiel%20Schematic.png)
 
-### Board Layout (Found the PCB Layouts folder)
+### Board Layout - Traces Laid Using EAGLE Autorouter (Found the PCB Layouts folder)
 ![Board Schematic Image](https://github.com/JonathanGWesterfield/CSCE462/blob/master/Project%20Files/AutoSpiel%20Images/AutoSpiel%20Board.png)
 
 ### The Glockenspiel
